@@ -41,9 +41,11 @@
 
 <div align="center">
 
-![TheKingV5's GitHub stats](https://github-readme-stats.vercel.app/api?username=TheKingV5&show_icons=true&theme=tokyonight&hide_border=true&count_private=true)
+![Profile Details](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=TheKingV5&theme=tokyonight)
 
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=TheKingV5&layout=compact&theme=tokyonight&hide_border=true)
+![Repos per Language](https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=TheKingV5&theme=tokyonight)
+
+![Streak](https://streak-stats.demolab.com/?user=TheKingV5&theme=tokyonight)
 
 </div>
 
