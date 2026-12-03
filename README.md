@@ -37,17 +37,6 @@
 
 ---
 
-## 📊 GitHub 数据
-
-<div align="center">
-
-![TheKingV5's GitHub stats](https://github-readme-stats.vercel.app/api?username=TheKingV5&show_icons=true&theme=tokyonight&hide_border=true&count_private=true)
-
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=TheKingV5&layout=compact&theme=tokyonight&hide_border=true)
-
-</div>
-
----
 
 <div align="center">
 
