@@ -8,7 +8,7 @@
 [![GitHub stars](https://img.shields.io/github/stars/TheKingV5?style=flat-square&logo=github&color=181717)](https://github.com/TheKingV5?tab=repositories)
 [![Profile views](https://komarev.com/ghpvc/?username=TheKingV5&style=flat-square&color=blue)](https://github.com/TheKingV5)
 
-[![Typing SVG](https://readme-typing-svg.demolab.com/?font=Fira+Code&size=22&pause=1000&color=58A6FF&center=true&vCenter=true&width=600&lines=%24+whoami%3BTheKingV5+%E2%80%94+%E8%87%AA%E5%BB%BA%E7%8E%A9%E5%AE%B6%3B%24+cat+~%2Fstack.txt%3BOracle+Cloud+%C2%B7+Xray+%C2%B7+Docker+%C2%B7+RomM%3B%24+uptime%3Bself-hosting+24%2F7)](https://git.io/typing-svg)
+<img src="assets/terminal.svg" width="820" alt="terminal"/>
 
 </div>
 
@@ -41,11 +41,9 @@
 
 <div align="center">
 
-![Profile Details](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=TheKingV5&theme=tokyonight)
+![TheKingV5's GitHub stats](https://github-readme-stats.vercel.app/api?username=TheKingV5&show_icons=true&theme=tokyonight&hide_border=true&count_private=true)
 
-![Repos per Language](https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=TheKingV5&theme=tokyonight)
-
-![Streak](https://streak-stats.demolab.com/?user=TheKingV5&theme=tokyonight)
+![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=TheKingV5&layout=compact&theme=tokyonight&hide_border=true)
 
 </div>
 
